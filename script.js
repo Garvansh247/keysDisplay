@@ -18,6 +18,8 @@ const reset=document.querySelector("#resetButton");
 
 reset.addEventListener
 ("click",()=>{
+    // e.preventDefault(); // prevents Space or Enter triggering it accidentally // but if i write it then reset is not working
     keyTable.classList.remove("visible");
     keyTable.classList.add("hidden");
+    reset.blur(); // removes focus from the button
 });
